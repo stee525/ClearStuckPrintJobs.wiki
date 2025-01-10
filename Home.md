@@ -9,21 +9,21 @@ The PrintQueue Monitor and Cleaner is a PowerShell script that monitors and clea
 ### PowerShell Version:
 - The script requires PowerShell 5.1 or later.
 - Check your version by running:
-$PSVersionTable.PSVersion
+`$PSVersionTable.PSVersion`
 
 ### Administrator Privileges:
 - The script must be executed with admin rights to manage the print spooler service.
 ### PrintManagement Module:
 - The script uses the Get-PrintJob and Remove-PrintJob cmdlets from the PrintManagement module.
 - If these cmdlets are unavailable, install the module using:
-Install-Module -Name PrintManagement -Force
+`Install-Module -Name PrintManagement -Force`
 - Note: Ensure PowerShellGet is updated before installing the module. Update it using:
-Install-Module PowerShellGet -Force
+`Install-Module PowerShellGet -Force`
 
 ## # Usage
 ## Running the Script
 1. Manually via PowerShell: Execute the script using:
-PowerShell -ExecutionPolicy Bypass -File "C:\Scripts\ClearStuckPrintJobs.ps1"
+`PowerShell -ExecutionPolicy Bypass -File "C:\Scripts\ClearStuckPrintJobs.ps1"`
 2. Automated Execution:
 
 Use Task Scheduler to automate the script (See "Automation" below).
