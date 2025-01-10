@@ -24,26 +24,7 @@ The PrintQueue Monitor and Cleaner is a PowerShell script that monitors and clea
 ## Running the Script
 1. Manually via PowerShell: Execute the script using:
 `PowerShell -ExecutionPolicy Bypass -File "C:\Scripts\ClearStuckPrintJobs.ps1"`
-2. Automated Execution:
-
-Use Task Scheduler to automate the script (See "Automation" below).
-
-## Configuration
-The script is configurable with the following variables:
-
-<html>
-<body>
-<!--StartFragment-->
-Variable | Description | Default Value
--- | -- | --
-$StuckThresholdMinutes | Threshold in minutes to detect stuck print jobs. | 3 minutes
-$RetryWaitMinutes | Wait time before rechecking for stuck print jobs. | 1 minute
-$LogFile | Path to the log file for successful actions. | C:\Scripts\PrintQueueCleanup.log
-$ErrorLogFile | Path to the log file for errors. | C:\Scripts\PrintQueueErrors.log
-
-<!--EndFragment-->
-</body>
-</html>
+2. Automated Execution
 
 # FAQs
 ### Q: Can this script run on a remote server?
